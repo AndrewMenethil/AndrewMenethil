@@ -25,7 +25,7 @@
   - Argo Workflow
   - Snowflake, ClickHouse, Greenplum, PostgreSQL
   - DBT
-  - Docker
+  - Docker, Kubernetes
   - Linux, Git, Bash
   - Metabase, Power BI
 
