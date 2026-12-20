@@ -19,8 +19,12 @@
   - Python (Pandas, SQLAlchemy)
   - SQL
   - Apache Airflow
+  - Apache Hadoop
   - Apache Spark (PySpark)
-  - ClickHouse, PostgreSQL
+  - Apache Kafka
+  - Argo Workflow
+  - Snowflake, ClickHouse, Greenplum, PostgreSQL
+  - DBT
   - Docker
   - Linux, Git, Bash
   - Metabase, Power BI
